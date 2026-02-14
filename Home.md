@@ -1,1 +1,2 @@
-Welcome to the Ray-Clock wiki!
+Welcome to the Ray-Clock wiki
+[text](url)
