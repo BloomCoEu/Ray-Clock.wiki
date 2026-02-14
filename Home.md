@@ -1,2 +1,2 @@
 Welcome to the Ray-Clock wiki
-[text](url)
+[Tech Stack](https://github.com/BloomCoEu/Ray-Clock/wiki/Mono_Repo_Tech_Stack)
